@@ -1,0 +1,48 @@
+.color-list {
+  display: grid;
+  gap: 2px;
+}
+
+.color-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.color-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.color-value code {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.color-chip {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--seg-on-line);
+  overflow: hidden;
+}
+
+.color-chip:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.color-chip input {
+  position: absolute;
+  inset: -8px;
+  width: calc(100% + 16px);
+  height: calc(100% + 16px);
+  opacity: 0;
+  cursor: pointer;
+}

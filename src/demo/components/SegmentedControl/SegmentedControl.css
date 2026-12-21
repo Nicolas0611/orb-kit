@@ -1,0 +1,62 @@
+.segmented {
+  --count: 4;
+  --index: 0;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+  margin-top: 28px;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--seg);
+  transition: background-color 0.3s ease;
+}
+
+.segmented button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 38px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.segmented button:hover,
+.segmented button[aria-checked='true'] {
+  color: var(--text);
+}
+
+.segmented-thumb {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: calc((100% - 6px) / var(--count));
+  border-radius: 999px;
+  background: var(--seg-on);
+  border: 1px solid var(--seg-on-line);
+  transform: translateX(calc(var(--index) * 100%));
+  transition:
+    transform 0.34s cubic-bezier(0.3, 0.8, 0.2, 1),
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.segmented.small {
+  margin-top: 0;
+}
+
+.segmented.small button {
+  height: 34px;
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .segmented-thumb {
+    transition: none;
+  }
+}

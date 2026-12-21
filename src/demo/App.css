@@ -1,0 +1,19 @@
+.page {
+  min-height: 100dvh;
+  padding: 28px clamp(16px, 4vw, 48px) 64px;
+}
+
+.shell {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 1080px) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

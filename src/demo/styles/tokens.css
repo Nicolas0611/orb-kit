@@ -1,0 +1,40 @@
+/* Colour and type tokens for both themes. Every colour in the playground comes from here. */
+
+:root {
+  --font: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --page: #0b0b0b;
+  --card: #141414;
+  --line: #242424;
+  --text: #f5f5f5;
+  --soft: #b0b0b0;
+  --muted: #858585;
+  --seg: #1c1c1c;
+  --seg-on: #272727;
+  --seg-on-line: #363636;
+  --solid: #fafafa;
+  --solid-text: #0a0a0a;
+  --hover: #1e1e1e;
+  --ok: #5bbf7a;
+  --focus: #7aa7ff;
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --page: #f7f7f7;
+  --card: #ffffff;
+  --line: #e6e6e6;
+  --text: #0a0a0a;
+  --soft: #4d4d4d;
+  --muted: #707070;
+  --seg: #f3f3f3;
+  --seg-on: #ffffff;
+  --seg-on-line: #e2e2e2;
+  --solid: #0a0a0a;
+  --solid-text: #ffffff;
+  --hover: #f3f3f3;
+  --ok: #2f8f4e;
+  --focus: #2456c8;
+  color-scheme: light;
+}

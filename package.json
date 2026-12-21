@@ -16,6 +16,14 @@
     "shader",
     "animation"
   ],
+  "homepage": "https://nicolas0611.github.io/orb-kit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicolas0611/orb-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nicolas0611/orb-kit/issues"
+  },
   "author": "Nicolas Sierra",
   "license": "MIT",
   "type": "module",

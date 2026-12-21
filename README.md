@@ -2,6 +2,10 @@
 
 A voice agent orb for React. A glass shape with folded silk ribbons inside that move with what the agent is doing and how loud it speaks. Drawn by a single WebGL fragment shader through three.js.
 
+**[Try the playground →](https://nicolas0611.github.io/orb-kit/)**
+
+![An orb in the listening state, next to the agent's status](https://raw.githubusercontent.com/Nicolas0611/orb-kit/main/docs/orb.png)
+
 - Four states (idle, listening, thinking, speaking) that ease into each other
 - Reacts to a live voice level, without re-rendering React
 - Dark and light themes, any colour
